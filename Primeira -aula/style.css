@@ -1,0 +1,117 @@
+body{
+    background-color: #f3ed94;
+
+}
+
+.cabecalho{
+background-image: url('video/Guitar_solo_gif.gif');
+    background-size: cover;      
+    background-position: center; 
+    height: 300px;               
+    display: flex;               
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 246, 246);
+}
+.amarelo{
+    color: rgb(252, 236, 10);
+    box-shadow: 0px 4px 10px rgba(255, 230, 0, 0.2);
+    
+}
+.fonte{
+  .archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+}
+
+.loja{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;              
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.violao{
+    width: 200px;
+    margin: 40px;
+    border-radius: 40px;
+    justify-content: left;
+}
+details {
+  margin-top: 10px;
+  cursor: pointer;
+  background: #fdfb95fd;
+  border-radius: 5px;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+summary {
+  font-weight: bold;
+  list-style: none; 
+  color: #000000;   
+  outline: none;
+}
+
+summary::-webkit-details-marker {
+  display: none; 
+}
+
+details[open] summary {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ffc400;
+  color: #333;
+}
+
+.tagima{
+    border-radius: 40px;
+    width: 200px;
+    margin: 40px;   
+}
+ .centralizar{
+  text-align: center;
+ }
+
+.valor1{
+  margin: -3%;
+  color: #5e5128;
+}
+.valor2{
+  margin: -3%;
+  color: #5e5128;
+}
+.valor3{
+  margin: -3%;
+  color: #5e5128;
+}
+
+.teclado{
+width: 210px;
+height: -210px;
+margin: 20px;
+ object-fit: contain;
+ border-radius: 40px;
+}
+
+.links {
+position: absolute; 
+top: 20px;          
+right: 20px;        
+display: flex;      
+gap: 10px;          
+z-index: 100;       
+background-color: #ffe600;
+color: #5e5128;
+border-radius: 10%;
+}
+
+
+p{
+    margin: 0%;
+}
